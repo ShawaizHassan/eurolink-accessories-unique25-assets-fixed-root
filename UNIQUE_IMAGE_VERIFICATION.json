@@ -1,0 +1,257 @@
+{
+  "build_id": "EL-UNIQUE25-V1",
+  "product_images": 25,
+  "unique_hashes": 25,
+  "all_files": [
+    {
+      "file": "cable-35w-usb-c-braided.png",
+      "sha256": "edad30df552ea3c54c5f45e3f435f009f3a965c01f0b0712a71ce1ebb51193b7",
+      "size": 699974,
+      "dimensions": [
+        1280,
+        993
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "charger-25w-eu-single-head.png",
+      "sha256": "a72deefe8cd01af8cb385d9ceeee572c627528702af9ea269851768fedaa1208",
+      "size": 84163,
+      "dimensions": [
+        267,
+        496
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "charger-35w-eu-orange-set.png",
+      "sha256": "f3bd199fc9785e219f5893c1deb579401337dce44df183bfb1b8f4edc096b662",
+      "size": 246245,
+      "dimensions": [
+        443,
+        416
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "charger-35w-eu-single-head.png",
+      "sha256": "8aa9f61079b336718f266a1733634dfb981f0040a03db8faf89ca35c53bf68d5",
+      "size": 312914,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "charger-45w-eu-travel-adapter.png",
+      "sha256": "f75df0a45ee6020e66c5917f32bbdacc7ffde12ed1388ada1f548420e113cf3c",
+      "size": 327255,
+      "dimensions": [
+        544,
+        575
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "charger-67w-dual-port-gan.png",
+      "sha256": "43f8e37691df1019009835ae67fa3551efa68ff73f11ef7ff502479cf2d1d796",
+      "size": 166740,
+      "dimensions": [
+        514,
+        569
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "premium-gen-3.jpg",
+      "sha256": "0b939f17dbf23f94b43f289b398ff8fcef7202008a2aaf9a05cb76decef99f36",
+      "size": 82385,
+      "dimensions": [
+        960,
+        960
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "premium-gen-4.jpg",
+      "sha256": "a7b27cd7de3fa3cabebcf294dd5a71b58a21e41e758d65153e3caeb93a8478a8",
+      "size": 51366,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "premium-gen-5.jpg",
+      "sha256": "3febf1c5e7378f672f77fbbc5f5cd5886466abd4bcd3987b9c644cf304f235d8",
+      "size": 71798,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "premium-gen-7.jpg",
+      "sha256": "bf91d65cbf6015631533f7e10d1e8fd2166a95e380032f88ce006c86fadaa4aa",
+      "size": 33588,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "premium-gen-8.jpg",
+      "sha256": "fe986ea566246a0fd0cf96bf62f56c1707376a77648007954683bf99bc13b569",
+      "size": 53000,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-gen-3.jpg",
+      "sha256": "eaad7c3d25e504de810241898d95a1931784e4c2ab693fd8b49dd5c6ee1d0e58",
+      "size": 82390,
+      "dimensions": [
+        960,
+        960
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-gen-4.jpg",
+      "sha256": "a0e5d68251d25175380df62e6df94cb18ecd75529e4d04cf5541e3d0167b66d5",
+      "size": 51345,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-gen-5.jpg",
+      "sha256": "261bbd41101ce0c38e913ddaea79fedd69af038f0714aadd60ec764406bb8395",
+      "size": 71794,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-gen-7.jpg",
+      "sha256": "82aa5f5ccd6ad70095bd2af3c91d3a14b7be51646674b1c55a434a7d0b8f668d",
+      "size": 33608,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-gen-8.jpg",
+      "sha256": "95c4e9ab947404a25e2e810c02f220eed07463c2d968aee8ec868271e77b35fa",
+      "size": 53025,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "standard-pro4.jpg",
+      "sha256": "8d101d2b1ed614c849a06b74a4b6d933912c65793874747be9d83fcf858f8274",
+      "size": 63960,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-gen-3.jpg",
+      "sha256": "a5b25068dd09f3b10049f7e80e7e895fa422ec1ac02c80ad1f4b5598e81bfd61",
+      "size": 82389,
+      "dimensions": [
+        960,
+        960
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-gen-4.jpg",
+      "sha256": "05ddbdab70030a35de8aa14c71cbaeec86c4f9d1fe751caef5d17a523f6c9a37",
+      "size": 51378,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-gen-5.jpg",
+      "sha256": "918f185a09a7c9f1718f6c87325c9a0aad7446c0d274a012bd9573fe5d99503e",
+      "size": 71835,
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-gen-7.jpg",
+      "sha256": "e2a44813449f5086799458cae5da87307ae9355a895a734972ec9531e94742dc",
+      "size": 33585,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-gen-8.jpg",
+      "sha256": "5839dae227f55bb778eb11eec6985d69be693fa57bbad29c2d3c1685c206c899",
+      "size": 53011,
+      "dimensions": [
+        800,
+        800
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-i12.jpg",
+      "sha256": "62001103c265b485aa6a66cecf1275e5447a2518698dc2468cbea913774c378d",
+      "size": 43731,
+      "dimensions": [
+        960,
+        960
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-pro4.jpg",
+      "sha256": "6a647d65317979f6db55884ee92a70a798e2a55aed330faeb91065df6bd5d7aa",
+      "size": 63966,
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "format": "JPEG"
+    },
+    {
+      "file": "value-pro6.jpg",
+      "sha256": "27cac43ae4bae55f8c7e209d66c7f46b121d33269a34add4c7a118df9f6e18ba",
+      "size": 43616,
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "format": "JPEG"
+    }
+  ]
+}

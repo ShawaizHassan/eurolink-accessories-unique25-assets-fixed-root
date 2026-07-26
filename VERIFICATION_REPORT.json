@@ -1,0 +1,19 @@
+{
+  "product_count": 25,
+  "unique_product_ids": 25,
+  "product_image_references": 25,
+  "unique_image_keys_used": 25,
+  "declared_image_keys": 25,
+  "unresolved_image_keys": [],
+  "asset_files": 16,
+  "missing_asset_files": [],
+  "duplicate_binary_asset_groups": [],
+  "brand": "EuroLink Accessories",
+  "removed_exchange_notice": true,
+  "corrected_c_to_c_name": true,
+  "stale_image_error_state_fix": {
+    "ProductCard": "imgError resets whenever product.image changes",
+    "ProductModal": "imgError resets whenever product.id or product.image changes",
+    "reason": "React Fast Refresh can preserve prior onError state after asset mappings are corrected"
+  }
+}
